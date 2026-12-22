@@ -2,7 +2,7 @@
 
 BSP node builder, for Doom Builder PSX.
 
-Based on the program D64BSP by Samuel Villareal (Kaiser)
+Based on the program D64BSP by Samuel Villarreal (Kaiser)
 
 
 # These were the changes I made at the time
